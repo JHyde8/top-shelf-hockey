@@ -2,7 +2,7 @@
 
 A controller hockey game for Windows. Play alone, or online with friends: on the ice, in the stands or as a referee.
 
-**[Download the newest version](https://github.com/JHyde8/top-shelf-hockey/releases/latest)**: get the file that starts with `Top-Shelf-Hockey-Setup` and ends in `.exe`, and open it.
+**[Download Top Shelf Hockey](https://github.com/JHyde8/top-shelf-hockey/releases/latest/download/Top-Shelf-Hockey.exe)**, then open the file.
 
 - Windows may say the publisher is unknown, because the program is not signed. Choose **More info**, then **Run anyway**.
 - After that the game updates itself. Your level, character and Puck Bucks are kept.
