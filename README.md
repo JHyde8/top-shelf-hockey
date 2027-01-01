@@ -11,7 +11,13 @@ A controller hockey game for Windows. Play alone, or online with friends: on the
 ## Sound credits
 
 
-Everything except the whistle and goal horn comes from the FSD50K dataset (zenodo.org/records/4060432), a published collection of Freesound recordings. `tools/build-sounds.py` trims, filters, layers and loops them, so most files here mix several recordings. Numbers are Freesound IDs.
+Everything except the whistle, the goal horn, the anthem and the clubs' songs comes from the FSD50K dataset (zenodo.org/records/4060432), a published collection of Freesound recordings. `tools/build-sounds.py` trims, filters, layers and loops them, so most files here mix several recordings. Numbers are Freesound IDs.
+
+### National anthem
+
+| Artist | Recording | |
+|---|---|---|
+| **Kendall Robbins** | The Star-Spangled Banner, sung before every game (anthem.mp3) | Recorded by her and used in this game. It is not public domain or Creative Commons: ask before using it anywhere else |
 
 ### Credit required
 
@@ -36,4 +42,4 @@ Everything except the whistle and goal horn comes from the FSD50K dataset (zenod
 
 ### Made for the game
 
-- boo: made from tones and noise by `tools/build-boo.py`. No voices were added to the game: what is left of people is the recorded crowds above.
+- boo: made from tones and noise by `tools/build-boo.py`. Apart from the singer of the anthem no voices were added to the game: what is left of people is the recorded crowds above.
